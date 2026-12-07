@@ -4,7 +4,7 @@
 
 ## 使用方法
 
-1. 在 [Releases](https://github.com/xiayuan0817/There-is-no-repository-here/releases/latest) 下载 EXE 和“台服汉化更新包.apupdate”，放在同一个文件夹内。
+1. 在 [Releases](https://github.com/xiayuan0817/There-is-no-repository-here/releases/latest) 下载 EXE 和 .apupdate 资源包，放在同一个文件夹内。
 2. 完全退出游戏和启动器，运行 EXE，点击“应用简体中文”。
 3. 需要还原时，打开“还原”页操作。
 
